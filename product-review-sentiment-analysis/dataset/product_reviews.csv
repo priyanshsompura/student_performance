@@ -1,0 +1,201 @@
+review_id,product_name,review_text,sentiment
+R001,Wireless Headphones,"The sound is crisp and the battery lasts all day.",positive
+R002,Wireless Headphones,"Comfortable ear cups and excellent noise cancellation.",positive
+R003,Wireless Headphones,"Pairing was quick and the audio quality is fantastic.",positive
+R004,Wireless Headphones,"Great value for the price, with clear and balanced sound.",positive
+R005,Wireless Headphones,"These headphones feel premium and work perfectly.",positive
+R006,Wireless Headphones,"The battery life is impressive and charging is fast.",positive
+R007,Wireless Headphones,"Easy to connect, comfortable to wear, and very reliable.",positive
+R008,Wireless Headphones,"Music sounds rich and calls come through clearly.",positive
+R009,Wireless Headphones,"I am very happy with this purchase; the sound is wonderful.",positive
+R010,Wireless Headphones,"Lightweight design and excellent audio make these a pleasure to use.",positive
+R011,Wireless Headphones,"The controls are simple and the connection stays stable.",positive
+R012,Wireless Headphones,"Better than expected, with great sound and a sturdy case.",positive
+R013,Wireless Headphones,"I use them every day and they have been flawless.",positive
+R014,Wireless Headphones,"Comfortable fit, strong battery, and impressive sound.",positive
+R015,Wireless Headphones,"The microphone sounds clear and setup took only a minute.",positive
+R016,Wireless Headphones,"Excellent headphones that are worth every penny.",positive
+R017,Wireless Headphones,"The noise cancellation works beautifully on my commute.",positive
+R018,Wireless Headphones,"They fit well and the sound is clean at every volume.",positive
+R019,Wireless Headphones,"Reliable connection and long battery life; highly recommended.",positive
+R020,Wireless Headphones,"A fantastic product with thoughtful design and great performance.",positive
+R021,Travel Mug,"Keeps my coffee hot for hours and does not leak.",positive
+R022,Travel Mug,"The lid seals tightly and the mug is easy to clean.",positive
+R023,Travel Mug,"Sturdy, attractive, and exactly the right size for my commute.",positive
+R024,Travel Mug,"Excellent insulation keeps drinks at the perfect temperature.",positive
+R025,Travel Mug,"This mug feels durable and fits perfectly in my cup holder.",positive
+R026,Travel Mug,"No spills in my bag and the handle is comfortable to hold.",positive
+R027,Travel Mug,"The finish looks great and it keeps tea warm all morning.",positive
+R028,Travel Mug,"Easy to wash, well made, and great for everyday use.",positive
+R029,Travel Mug,"I love this mug; it keeps drinks hot and the lid works well.",positive
+R030,Travel Mug,"Great quality and a secure lid make this perfect for travel.",positive
+R031,Travel Mug,"The mug is lightweight, leakproof, and very convenient.",positive
+R032,Travel Mug,"It keeps water cold for hours and cleans up easily.",positive
+R033,Travel Mug,"A beautiful design with excellent insulation.",positive
+R034,Travel Mug,"Solid construction and no leaks after weeks of use.",positive
+R035,Travel Mug,"This is a practical, high-quality mug that I would buy again.",positive
+R036,Travel Mug,"The lid opens smoothly and the mug stays warm for a long time.",positive
+R037,Travel Mug,"Perfect for the office: compact, sturdy, and reliable.",positive
+R038,Travel Mug,"I am impressed by the quality and the dependable seal.",positive
+R039,Travel Mug,"The color is lovely and the mug works exactly as described.",positive
+R040,Travel Mug,"Excellent travel mug with a comfortable grip and no spills.",positive
+R041,Phone Case,"The case fits perfectly and protects my phone without adding bulk.",positive
+R042,Phone Case,"Buttons are responsive and the clear finish still looks new.",positive
+R043,Phone Case,"Great protection, a nice grip, and easy access to every port.",positive
+R044,Phone Case,"It feels sturdy and survived several accidental drops.",positive
+R045,Phone Case,"The case looks sleek and fits my phone exactly.",positive
+R046,Phone Case,"Good quality materials and excellent corner protection.",positive
+R047,Phone Case,"Installation was easy and the case has a comfortable texture.",positive
+R048,Phone Case,"A slim case that protects well and does not slip from my hand.",positive
+R049,Phone Case,"The camera cover is useful and the fit is secure.",positive
+R050,Phone Case,"Fantastic case for the price; durable and attractive.",positive
+R051,Phone Case,"It protects the screen edges and all the buttons work well.",positive
+R052,Phone Case,"Lightweight, strong, and simple to put on.",positive
+R053,Phone Case,"The color is accurate and the case feels premium.",positive
+R054,Phone Case,"My phone feels safe and the case still fits in my pocket.",positive
+R055,Phone Case,"A reliable case with a precise fit and solid protection.",positive
+R056,Phone Case,"The grip is excellent and the finish resists fingerprints.",positive
+R057,Phone Case,"This case is well designed and has protected my phone perfectly.",positive
+R058,Phone Case,"Easy to install, sturdy around the corners, and good looking.",positive
+R059,Phone Case,"All ports line up and the buttons feel great.",positive
+R060,Phone Case,"Excellent fit and dependable protection for everyday use.",positive
+R061,Wireless Headphones,"The sound is tinny and the battery dies after an hour.",negative
+R062,Wireless Headphones,"Uncomfortable ear cups and terrible noise cancellation.",negative
+R063,Wireless Headphones,"Pairing keeps failing and the audio quality is awful.",negative
+R064,Wireless Headphones,"Poor value for the price; the sound is distorted.",negative
+R065,Wireless Headphones,"These headphones feel cheap and stopped working immediately.",negative
+R066,Wireless Headphones,"The battery life is disappointing and charging is very slow.",negative
+R067,Wireless Headphones,"Difficult to connect, painful to wear, and unreliable.",negative
+R068,Wireless Headphones,"Music sounds muddy and calls are impossible to understand.",negative
+R069,Wireless Headphones,"I regret this purchase; the sound is terrible.",negative
+R070,Wireless Headphones,"Heavy design and poor audio make these unpleasant to use.",negative
+R071,Wireless Headphones,"The controls are confusing and the connection drops constantly.",negative
+R072,Wireless Headphones,"Worse than expected, with weak sound and a flimsy case.",negative
+R073,Wireless Headphones,"I use them rarely because they keep cutting out.",negative
+R074,Wireless Headphones,"Bad fit, weak battery, and disappointing sound.",negative
+R075,Wireless Headphones,"The microphone is muffled and setup was frustrating.",negative
+R076,Wireless Headphones,"Terrible headphones that are not worth the money.",negative
+R077,Wireless Headphones,"The noise cancellation barely works on my commute.",negative
+R078,Wireless Headphones,"They hurt my ears and the sound is harsh at every volume.",negative
+R079,Wireless Headphones,"Unreliable connection and short battery life; I cannot recommend them.",negative
+R080,Wireless Headphones,"A poor product with awkward design and bad performance.",negative
+R081,Travel Mug,"My coffee is cold quickly and the mug leaks everywhere.",negative
+R082,Travel Mug,"The lid never seals and the mug is difficult to clean.",negative
+R083,Travel Mug,"Flimsy, unattractive, and the wrong size for my cup holder.",negative
+R084,Travel Mug,"The insulation is poor and drinks become cold almost immediately.",negative
+R085,Travel Mug,"This mug feels cheap and does not fit in my car.",negative
+R086,Travel Mug,"It spilled in my bag and the handle is uncomfortable.",negative
+R087,Travel Mug,"The finish scratched right away and tea gets cold too fast.",negative
+R088,Travel Mug,"Hard to wash, poorly made, and frustrating to use.",negative
+R089,Travel Mug,"I dislike this mug; it does not keep drinks warm.",negative
+R090,Travel Mug,"Poor quality and a loose lid make this bad for travel.",negative
+R091,Travel Mug,"The mug is bulky, leaky, and inconvenient.",negative
+R092,Travel Mug,"It cannot keep water cold and is difficult to clean.",negative
+R093,Travel Mug,"An ugly design with almost no insulation.",negative
+R094,Travel Mug,"The construction is flimsy and it leaks after a few uses.",negative
+R095,Travel Mug,"This is an impractical, low-quality mug that I would not buy again.",negative
+R096,Travel Mug,"The lid sticks and the mug loses heat very quickly.",negative
+R097,Travel Mug,"Bad for the office: awkward, weak, and unreliable.",negative
+R098,Travel Mug,"I am disappointed by the poor quality and leaky seal.",negative
+R099,Travel Mug,"The color is wrong and the mug does not work as described.",negative
+R100,Travel Mug,"A terrible travel mug with a slippery grip and constant spills.",negative
+R101,Phone Case,"The case does not fit and leaves my phone completely exposed.",negative
+R102,Phone Case,"Buttons are hard to press and the finish scratched immediately.",negative
+R103,Phone Case,"Poor protection, an awkward grip, and blocked ports.",negative
+R104,Phone Case,"It feels flimsy and cracked after one small drop.",negative
+R105,Phone Case,"The case looks cheap and does not fit my phone.",negative
+R106,Phone Case,"Bad materials and almost no corner protection.",negative
+R107,Phone Case,"Installation was difficult and the case feels slippery.",negative
+R108,Phone Case,"A bulky case that offers very little protection.",negative
+R109,Phone Case,"The camera cover is annoying and the fit is loose.",negative
+R110,Phone Case,"Awful case for the price; weak and unattractive.",negative
+R111,Phone Case,"It does not protect the screen and the buttons barely work.",negative
+R112,Phone Case,"Heavy, fragile, and difficult to put on.",negative
+R113,Phone Case,"The color is inaccurate and the case feels low quality.",negative
+R114,Phone Case,"My phone keeps sliding out and the case will not stay on.",negative
+R115,Phone Case,"A poorly designed case with a loose fit and weak protection.",negative
+R116,Phone Case,"The grip is slippery and the finish attracts fingerprints.",negative
+R117,Phone Case,"This case is cheaply made and has already damaged my phone.",negative
+R118,Phone Case,"Hard to install, weak around the corners, and ugly.",negative
+R119,Phone Case,"Ports do not line up and the buttons feel stiff.",negative
+R120,Phone Case,"Terrible fit and unreliable protection for everyday use.",negative
+R121,Coffee Maker,"This is a wonderful product and it works exactly as promised.",positive
+R122,Running Shoes,"I am delighted with the quality and would happily buy these again.",positive
+R123,Desk Lamp,"Setup was easy and the light is bright, pleasant, and reliable.",positive
+R124,Water Bottle,"Excellent quality, great design, and no problems so far.",positive
+R125,Backpack,"I love this product; it is comfortable and very well made.",positive
+R126,Smart Watch,"Everything works perfectly and the instructions were clear.",positive
+R127,Kitchen Scale,"A great purchase that exceeded my expectations.",positive
+R128,USB Charger,"Fast, dependable, and excellent value for the money.",positive
+R129,Blender,"The product is easy to use and the results are fantastic.",positive
+R130,Keyboard,"Wonderful quality and a comfortable design for everyday use.",positive
+R131,Air Purifier,"I am pleased with this purchase and recommend it to others.",positive
+R132,Backpack,"Strong materials, useful pockets, and a comfortable fit.",positive
+R133,Coffee Maker,"This works beautifully and makes my mornings easier.",positive
+R134,Desk Lamp,"The quality is impressive and the product looks great.",positive
+R135,Smart Watch,"I am very satisfied; it is accurate and simple to operate.",positive
+R136,Water Bottle,"A dependable product that is worth every penny.",positive
+R137,Running Shoes,"Comfortable from the first day and excellent for long walks.",positive
+R138,USB Charger,"It charges quickly and has worked without any issues.",positive
+R139,Kitchen Scale,"Accurate, sturdy, and much better than I expected.",positive
+R140,Blender,"I love using it; it is powerful, quiet, and easy to clean.",positive
+R141,Coffee Maker,"Completely disappointed with this purchase; it stopped working.",negative
+R142,Running Shoes,"I regret buying these; they are uncomfortable and poorly made.",negative
+R143,Desk Lamp,"Setup was difficult and the light is dim, harsh, and unreliable.",negative
+R144,Water Bottle,"Terrible quality, bad design, and it leaks constantly.",negative
+R145,Backpack,"I hate this product; it is uncomfortable and badly made.",negative
+R146,Smart Watch,"Nothing works properly and the instructions are confusing.",negative
+R147,Kitchen Scale,"A waste of money that did not meet my expectations.",negative
+R148,USB Charger,"Slow, unreliable, and poor value for the money.",negative
+R149,Blender,"The product is difficult to use and the results are awful.",negative
+R150,Keyboard,"Awful quality and an uncomfortable design for everyday use.",negative
+R151,Air Purifier,"I am unhappy with this purchase and cannot recommend it.",negative
+R152,Backpack,"Weak materials, useless pockets, and an uncomfortable fit.",negative
+R153,Coffee Maker,"This works badly and makes my mornings more frustrating.",negative
+R154,Desk Lamp,"The quality is disappointing and the product looks cheap.",negative
+R155,Smart Watch,"I am very dissatisfied; it is inaccurate and hard to operate.",negative
+R156,Water Bottle,"A faulty product that is not worth the money.",negative
+R157,Running Shoes,"Painful from the first day and terrible for walking.",negative
+R158,USB Charger,"It charges slowly and has failed several times.",negative
+R159,Kitchen Scale,"Inaccurate, flimsy, and much worse than I expected.",negative
+R160,Blender,"I hate using it; it is weak, noisy, and impossible to clean.",negative
+R161,General Product,"I love this product; it works great and the quality is excellent.",positive
+R162,General Product,"I absolutely love this product and use it every day.",positive
+R163,General Product,"Excellent product with amazing quality and no problems.",positive
+R164,General Product,"A great product that works perfectly and is easy to use.",positive
+R165,General Product,"This is a wonderful purchase and I am completely satisfied.",positive
+R166,General Product,"The quality is great and I would happily recommend this product.",positive
+R167,General Product,"I am pleased with this product; it is reliable and well made.",positive
+R168,General Product,"This product is fantastic and exceeded all my expectations.",positive
+R169,General Product,"Great quality, excellent performance, and very good value.",positive
+R170,General Product,"I love using this; it is convenient and works beautifully.",positive
+R171,General Product,"The product is excellent, dependable, and worth the price.",positive
+R172,General Product,"A brilliant product with a great design and quality.",positive
+R173,General Product,"This purchase made me happy; everything works as expected.",positive
+R174,General Product,"I am very happy with this product and its excellent quality.",positive
+R175,General Product,"Perfect product, great quality, and outstanding performance.",positive
+R176,General Product,"It works well, looks great, and feels like a quality product.",positive
+R177,General Product,"I would buy this again because it is reliable and fantastic.",positive
+R178,General Product,"Really good product that is simple to use and well made.",positive
+R179,General Product,"Wonderful quality and a great experience from the start.",positive
+R180,General Product,"The product is impressive, useful, and better than expected.",positive
+R181,General Product,"I hate this product; it does not work and the quality is awful.",negative
+R182,General Product,"I am completely disappointed with this purchase; it is a failure.",negative
+R183,General Product,"A terrible product with poor quality and constant problems.",negative
+R184,General Product,"This product works badly and is difficult to use.",negative
+R185,General Product,"This was a horrible purchase and I am completely dissatisfied.",negative
+R186,General Product,"The quality is poor and I would never recommend this product.",negative
+R187,General Product,"I am unhappy with this product; it is unreliable and badly made.",negative
+R188,General Product,"This product is awful and failed to meet my expectations.",negative
+R189,General Product,"Poor quality, terrible performance, and a waste of money.",negative
+R190,General Product,"I hate using this; it is frustrating and works badly.",negative
+R191,General Product,"The product is disappointing, unreliable, and not worth the price.",negative
+R192,General Product,"A bad product with a terrible design and quality.",negative
+R193,General Product,"This purchase made me regret spending my money.",negative
+R194,General Product,"I am very unhappy with this product and its poor quality.",negative
+R195,General Product,"Awful product, bad quality, and disappointing performance.",negative
+R196,General Product,"It does not work well, looks cheap, and feels poorly made.",negative
+R197,General Product,"I would never buy this again because it is unreliable and awful.",negative
+R198,General Product,"Really bad product that is frustrating to use and poorly made.",negative
+R199,General Product,"Terrible quality and a disappointing experience from the start.",negative
+R200,General Product,"The product is useless, frustrating, and much worse than expected.",negative
